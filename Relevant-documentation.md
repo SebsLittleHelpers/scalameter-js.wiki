@@ -1,4 +1,4 @@
-### How to record times
+### Record times in JavaScript
 [Bulletproof Javascript benchmarks](http://calendar.perfplanet.com/2010/bulletproof-javascript-benchmarks/)
 
 ### Garbage collection in JavaScript
