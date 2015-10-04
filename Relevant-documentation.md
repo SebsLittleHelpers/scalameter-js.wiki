@@ -8,3 +8,4 @@
 ### General relevant links
 * [Scala JS](https://github.com/scala-js)
 * [ScalaMeter](https://github.com/scalameter/scalameter)
+* [Benchmark.js](https://github.com/bestiejs/benchmark.js)
