@@ -4,3 +4,7 @@
 
 ### Garbage collection in JavaScript
 * [A tour of V8 Garbage Collection](http://jayconrod.com/posts/55/a-tour-of-v8-garbage-collection)
+
+### General relevant links
+* [Scala JS](https://github.com/scala-js)
+* [ScalaMeter](https://github.com/scalameter/scalameter)
