@@ -1,0 +1,1 @@
+[Bulletproof Javascript benchmarks](http://calendar.perfplanet.com/2010/bulletproof-javascript-benchmarks/)
