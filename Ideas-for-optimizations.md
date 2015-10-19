@@ -1,8 +1,13 @@
+# Warm up
+
+Constant-fold `a +[string] b`.
+
 # Longs
 
 Use the Opt TeaVM implementation.
 
 Special case `c * x` when `c` is a literal that is positive and `<= 0xffffL`, i.e., when `c & 0xffffL == c`. In that case, almost all of the `def *` code collapses away, and the implementation can be much more effective.
+Note: [here](https://github.com/scala-js/scala-js/blob/43aedf33b2e77684a7c35f17091a48362a73bd2f/tools/shared/src/main/scala/org/scalajs/core/tools/optimizer/OptimizerCore.scala#L1585-L1603) you can find existing examples of calling a method of `RuntimeLong` on a primitive `Long`.
 
 Special case `x <</>>/>>> c` for any constant on the right-hand-side, and force-inline the `def <<` to collapse most of the tests.
 
