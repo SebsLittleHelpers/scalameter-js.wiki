@@ -11,3 +11,6 @@
 # Scalameter Questions
 * Why do other things than the reporters need to have a filesystem ?
 * Why do you need picklers for generators ?
+
+# Publishing
+* http://central.sonatype.org/pages/ossrh-guide.html
