@@ -1,8 +1,8 @@
-# Things that can probably be ported on scalajs
+# Can probably be ported on scalajs
 * System properties
 * HtmlReporter
 
-# Things that might be ported on scalajs
+# Might be ported on scalajs
 * java.io.File
 * java.lang.ClassLoader
 
