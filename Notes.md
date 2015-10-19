@@ -1,16 +1,20 @@
-# Things to implement for sure
-* Stats library -> Done (replaced with jStat)
-* Pretty scalajs reporter
+# Things that can probably be ported on scalajs
+* System properties
+* HtmlReporter
+
+# Things that might be ported on scalajs
+* java.io.File
+* java.lang.ClassLoader
+
+# Other things that don't work
+* java.io.Object(Input/Output)Stream
+* java.net.URL
+* java.security.AccessControlException
 
 # General Questions
 * How can we have access to files in the browser ? Do we need it ?
-* How/need for separate vm executor ? (Answer with experiment)
-* Push addons to javalib back to scalajs ?
-* Use benchmarkjs way of measuring or scalajs highPrecisionTime enough ?
-
-# Scalameter Questions
-* Why do other things than the reporters need to have a filesystem ?
-* Why do you need picklers for generators ?
+* Need for separate vm executor ? (Answer with experiment)
+* How can we elegantly abstract java libs that scalameter depend on to compile to scalajs without modification
 
 # Publishing
 * http://central.sonatype.org/pages/ossrh-guide.html
