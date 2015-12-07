@@ -24,3 +24,47 @@ Constructing and destructing `Long`s into `hi`/`lo`:
 * `new RuntimeLong(i, 0) | new RuntimeLong(0, j)` is equivalent to `new RuntimeLong(i, j)`
 * `long.toInt` is equivalent to `long.lo`
 * `(long >>> 32).toInt` and `(long >> 32).toInt` are equivalent to `long.hi`
+
+# isInstanceOf
+
+```scala
+class Foo
+
+val x: Any
+
+x.isInstanceOf[Foo]
+
+Foo = 3
+Bar = 7
+
+const IsFoo = [0,0,0,1,0,0,0,1,1,0];
+const IsBar
+
+$tag
+x.$tag
+
+function $is_Foo(obj) {
+  return obj && IsFoo[obj.$tag];
+  // return obj && (obj.$tag === 3);
+  // return obj && { val t = obj.$tag; t >= 2 && t <= 6 }
+}
+
+function getClass(obj)
+
+x match {
+  case Foo()
+  case Bar()
+  case Foobar()
+}
+val x$2 = x
+if (x$2.isInstanceOf[Foo]) {
+  ...
+} else if (x$2.isInstanceOf[Bar]) ...
+
+val tag = if (x$2) 0 else (x$2.$tag | 0)
+switch (tag) {
+  case 5 | 3 | 2 => ...
+  case sfdes =>
+  case _ =>
+}
+```
